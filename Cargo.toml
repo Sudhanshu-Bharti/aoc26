@@ -1,0 +1,13 @@
+[package]
+name = "aoc-2026"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+itertools = "0.14"
+regex = "1.11"
+rustc-hash = "2.1"
+
+[profile.release]
+lto = true
+codegen-units = 1
